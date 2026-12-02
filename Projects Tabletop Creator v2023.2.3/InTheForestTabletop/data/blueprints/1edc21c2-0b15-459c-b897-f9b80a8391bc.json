@@ -1,143 +1,109 @@
 {
-  "json_version": 3,
-  "name": "BP_Builds",
-  "type": "card",
-  "layout_size_mm": "35, 35",
-  "main_panel_name": "tx_name",
-  "hint_order_index": 2,
-  "front_layers":
+  "json_version": 5,
+  "blueprints":
   [
     {
-      "name": "default",
-      "panels":
+      "name": "BP_Builds",
+      "type": "card",
+      "layout_size_mm": "35, 35",
+      "bleeding_size_mm": "0",
+      "main_panel_name": "tx_name",
+      "hint_order_index": 2,
+      "front_groups":
       [
         {
-          "name": "tx_name",
-          "data":
-          {
-            "layout_position": "17.81354, 30.66688",
-            "layout_size": "32.08989, 5.882982",
-            "panel_type": "text",
-            "value": "Edificio",
-            "text_font": "Calibri",
-            "text_size": "5.5",
-            "layout_constraint_v": "top",
-            "layout_constraint_h": "scale",
-            "color": "#454545FF",
-            "text_alignment_h": "left"
-          }
-        },
-        {
-          "name": "tx_desc",
-          "data":
-          {
-            "layout_position": "15.51012, 3.012369",
-            "layout_size": "28.06665, 3.212123",
-            "panel_type": "text",
-            "value": "[4]->C   [1]->X",
-            "text_size": "4",
-            "layout_constraint_v": "bottom",
-            "layout_constraint_h": "scale",
-            "text_alignment_h": "left",
-            "text_font": "Calibri",
-            "color": "#444444FF"
-          }
-        },
-        {
-          "name": "tx_val",
-          "data":
-          {
-            "layout_position": "30.44825, 24.10868",
-            "layout_size": "5.984962, 9.375106",
-            "panel_type": "text",
-            "value": "5M\n2C",
-            "text_size": "3.5",
-            "layout_constraint_v": "bottom",
-            "layout_constraint_h": "scale",
-            "text_alignment_h": "right",
-            "text_font": "Calibri",
-            "color": "#444444FF",
-            "text_alignment_v": "top",
-            "text_line_spacing": "-27"
-          }
-        },
-        {
-          "name": "logo_001",
-          "data":
-          {
-            "layout_position": "30.26546, 4.281737",
-            "layout_size": "6.965065, 6.547932",
-            "panel_type": "icon",
-            "value": "Sky/sun",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "background_color": "#27272700"
-          }
-        },
-        {
-          "name": "logo",
-          "data":
-          {
-            "layout_position": "16.51547, 16.84222",
-            "layout_size": "28.8199, 23.84632",
-            "panel_type": "image",
-            "value": "04877da0-dfb7-4ec0-9dbb-54e1d1af00b9.png",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale"
-          }
-        },
-        {
-          "name": "color",
-          "data":
-          {
-            "layout_position": "17.46186, 17.49674",
-            "layout_size": "33.39679, 33.65489",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "color": "#FFFFFFFF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "panel_editable": "False"
-          }
-        },
-        {
-          "name": "border",
-          "data":
-          {
-            "layout_position": "17.50871, 17.54228",
-            "layout_size": "35.01742, 35.08455",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "color": "#75CAE6FF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale"
-          }
-        }
-      ]
-    }
-  ],
-  "back_layers":
-  [
-    {
-      "name": "fixed_back",
-      "panels":
-      [
-        {
-          "name": "back_logo",
-          "data":
-          {
-            "layout_position": "17.5, 17.5",
-            "layout_size": "35, 35",
-            "panel_type": "image",
-            "color": "#FFFFFFFF",
-            "value": "bg_camp.png",
-            "layout_constraint_v": "scale",
-            "layout_constraint_h": "scale",
-            "panel_editable": "False",
-            "img_fit_mode": "fill",
-            "img_zoom": "1.5",
-            "img_offset": "-1, 8"
-          }
+          "name": "default",
+          "panels":
+          [
+            {
+              "name": "tx_name",
+              "data":
+              {
+                "layout_position": "1.768593, 1.391628",
+                "layout_size": "32.08989, 5.882982",
+                "panel_type": "text",
+                "value": "Edificio",
+                "text_font": "Calibri",
+                "text_size": "5.5",
+                "color": "#454545FF",
+                "text_alignment_h": "left"
+              }
+            },
+            {
+              "name": "tx_desc",
+              "data":
+              {
+                "layout_position": "1.476795, 30.38157",
+                "layout_size": "28.06665, 3.212123",
+                "panel_type": "text",
+                "value": "[4]->C   [1]->X",
+                "text_size": "4",
+                "text_alignment_h": "left",
+                "text_font": "Calibri",
+                "color": "#444444FF"
+              }
+            },
+            {
+              "name": "tx_val",
+              "data":
+              {
+                "layout_position": "27.45577, 6.203766",
+                "layout_size": "5.984962, 9.375106",
+                "panel_type": "text",
+                "value": "5M\n2C",
+                "text_size": "3.5",
+                "text_alignment_h": "right",
+                "text_font": "Calibri",
+                "color": "#444444FF",
+                "text_alignment_v": "top",
+                "text_line_spacing": "-27"
+              }
+            },
+            {
+              "name": "logo_001",
+              "data":
+              {
+                "layout_position": "26.78293, 27.4443",
+                "layout_size": "6.965065, 6.547932",
+                "panel_type": "icon",
+                "value": "Sky/sun",
+                "background_color": "#27272700"
+              }
+            },
+            {
+              "name": "logo",
+              "data":
+              {
+                "layout_position": "2.10552, 6.234619",
+                "layout_size": "28.8199, 23.84632",
+                "panel_type": "image",
+                "value": "04877da0-dfb7-4ec0-9dbb-54e1d1af00b9.png"
+              }
+            },
+            {
+              "name": "color",
+              "data":
+              {
+                "layout_position": "0.7634659, 0.6758156",
+                "layout_size": "33.39679, 33.65489",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "color": "#FFFFFFFF",
+                "panel_editable": "False"
+              }
+            },
+            {
+              "name": "border",
+              "data":
+              {
+                "layout_position": "0, -0.08455658",
+                "layout_size": "35.01742, 35.08455",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "color": "#75CAE6FF"
+              }
+            }
+          ]
         }
       ]
     }

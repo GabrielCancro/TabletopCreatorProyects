@@ -1,131 +1,101 @@
 {
-  "json_version": 3,
-  "name": "BP_Item",
-  "type": "card",
-  "layout_size_mm": "50, 30",
-  "main_panel_name": "titulo",
-  "hint_order_index": 0,
-  "front_layers":
+  "json_version": 5,
+  "blueprints":
   [
     {
-      "name": "default",
-      "panels":
+      "name": "BP_Item",
+      "type": "card",
+      "layout_size_mm": "50, 30",
+      "bleeding_size_mm": "0",
+      "main_panel_name": "titulo",
+      "hint_order_index": 0,
+      "front_groups":
       [
         {
-          "name": "titulo",
-          "data":
-          {
-            "layout_position": "25.80845, 25.78541",
-            "layout_size": "45.60152, 4.767014",
-            "panel_type": "text",
-            "value": "Nombre",
-            "text_font": "Calibri",
-            "layout_constraint_v": "top",
-            "layout_constraint_h": "scale",
-            "color": "#454545FF",
-            "text_alignment_h": "left"
-          }
-        },
-        {
-          "name": "tipo",
-          "data":
-          {
-            "layout_position": "12.31154, 22.57605",
-            "layout_size": "18.83608, 4.534689",
-            "panel_type": "text",
-            "value": "EQUIPABLE",
-            "text_size": "2.5",
-            "layout_constraint_v": "bottom",
-            "layout_constraint_h": "scale",
-            "text_font": "Calibri",
-            "color": "#565454FF",
-            "text_bold": "True"
-          }
-        },
-        {
-          "name": "descripcion",
-          "data":
-          {
-            "layout_position": "35.90832, 12.38947",
-            "layout_size": "24.75628, 22.89739",
-            "panel_type": "text",
-            "value": "Descripcion del item, detalles y forma de utilizarlo, ventajas y algun otro tipo de informacion interesante",
-            "text_size": "2.7",
-            "layout_constraint_v": "bottom",
-            "layout_constraint_h": "scale",
-            "text_font": "Calibri",
-            "color": "#444444FF",
-            "text_line_spacing": "-22",
-            "text_alignment_h": "left"
-          }
-        },
-        {
-          "name": "imagen",
-          "data":
-          {
-            "layout_position": "12.37206, 11.90502",
-            "layout_size": "19.36341, 18.96076",
-            "panel_type": "image",
-            "value": "04877da0-dfb7-4ec0-9dbb-54e1d1af00b9.png",
-            "procedural_radius": "5",
-            "color": "#FFFFFFFF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale"
-          }
-        },
-        {
-          "name": "color",
-          "data":
-          {
-            "layout_position": "25.19594, 15.04357",
-            "layout_size": "47.57552, 27.69011",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "procedural_radius": "4",
-            "color": "#FFFFFFFF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "panel_editable": "False"
-          }
-        },
-        {
-          "name": "border",
-          "data":
-          {
-            "layout_position": "25.30727, 15.11938",
-            "layout_size": "49.76789, 29.3921",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "procedural_radius": "5",
-            "color": "#75CAE6FF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "panel_editable": "False"
-          }
-        }
-      ]
-    }
-  ],
-  "back_layers":
-  [
-    {
-      "name": "fixed_back",
-      "panels":
-      [
-        {
-          "name": "back_logo",
-          "data":
-          {
-            "layout_position": "25, 15",
-            "layout_size": "50, 30",
-            "panel_type": "image",
-            "color": "#FFFFFFFF",
-            "value": "bg_items.png",
-            "layout_constraint_v": "scale",
-            "layout_constraint_h": "scale",
-            "panel_editable": "False",
-            "img_fit_mode": "fill"
-          }
+          "name": "default",
+          "panels":
+          [
+            {
+              "name": "titulo",
+              "data":
+              {
+                "layout_position": "3.00769, 1.831083",
+                "layout_size": "45.60152, 4.767014",
+                "panel_type": "text",
+                "value": "Nombre",
+                "text_font": "Calibri",
+                "color": "#454545FF",
+                "text_alignment_h": "left"
+              }
+            },
+            {
+              "name": "tipo",
+              "data":
+              {
+                "layout_position": "2.893499, 5.156605",
+                "layout_size": "18.83608, 4.534689",
+                "panel_type": "text",
+                "value": "EQUIPABLE",
+                "text_size": "2.5",
+                "text_font": "Calibri",
+                "color": "#565454FF",
+                "text_bold": "True"
+              }
+            },
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "layout_position": "23.53018, 6.161835",
+                "layout_size": "24.75628, 22.89739",
+                "panel_type": "text",
+                "value": "Descripcion del item, detalles y forma de utilizarlo, ventajas y algun otro tipo de informacion interesante",
+                "text_size": "2.7",
+                "text_font": "Calibri",
+                "color": "#444444FF",
+                "text_line_spacing": "-22",
+                "text_alignment_h": "left"
+              }
+            },
+            {
+              "name": "imagen",
+              "data":
+              {
+                "layout_position": "2.690353, 8.614601",
+                "layout_size": "19.36341, 18.96076",
+                "panel_type": "image",
+                "value": "04877da0-dfb7-4ec0-9dbb-54e1d1af00b9.png",
+                "procedural_radius": "5",
+                "color": "#FFFFFFFF"
+              }
+            },
+            {
+              "name": "color",
+              "data":
+              {
+                "layout_position": "1.40818, 1.111376",
+                "layout_size": "47.57552, 27.69011",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "procedural_radius": "4",
+                "color": "#FFFFFFFF",
+                "panel_editable": "False"
+              }
+            },
+            {
+              "name": "border",
+              "data":
+              {
+                "layout_position": "0.4233246, 0.1845703",
+                "layout_size": "49.76789, 29.3921",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "procedural_radius": "5",
+                "color": "#75CAE6FF",
+                "panel_editable": "False"
+              }
+            }
+          ]
         }
       ]
     }

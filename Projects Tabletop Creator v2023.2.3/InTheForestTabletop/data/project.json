@@ -1,10 +1,14 @@
 {
-  "json_version": 3,
-  "name": "InTheForestTabletop",
-  "creation_app_version": "2023.2.3a r513 ",
-  "creation_date": "20240821_133553",
-  "creation_date_unix": 1724247353,
-  "last_modification_app_version": "2023.2.3a r513 ",
-  "last_modification_date": "20250303_020015",
-  "last_modification_date_unix": 1740967215
+  "json_version": 5,
+  "project_info":
+  {
+    "name": "InTheForestTabletop",
+    "creation_app_version": "2023.2.3a r513 ",
+    "creation_date": "20240821_133553",
+    "creation_date_unix": 1724247353,
+    "last_modification_app_version": "2026.9.2 r1001 Gratis bd32e37e31719c7bb0f1fa994dbb720d",
+    "last_modification_user": "8f9b15e8b2a9cdede31e28569b70ba7df74a24e39ecac3ff32dc1ba792e8030d",
+    "last_modification_date": "20250303_020015",
+    "last_modification_date_unix": 1740967215
+  }
 }

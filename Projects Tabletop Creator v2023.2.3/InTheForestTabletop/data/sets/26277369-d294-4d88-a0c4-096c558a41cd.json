@@ -1,380 +1,397 @@
 {
-  "json_version": 3,
-  "name": "Events",
-  "blueprint_name": "BP_Event",
-  "hint_order_index": 1,
-  "zoom": 0.4749788,
-  "items":
+  "json_version": 5,
+  "sets":
   [
     {
-      "amount": 2,
-      "last_modification_date_unix": 1724464481,
-      "details":
+      "name": "Events",
+      "blueprint_name": "BP_Event",
+      "hint_order_index": 1,
+      "zoom": 0.4749788,
+      "collapsed": false,
+      "items":
       [
         {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "Noche Fría y Oscura"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247361,
+          "last_modification_date_unix": 1724464481,
+          "details":
+          [
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "Noche Fría y Oscura"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "<align=\"center\">La pesada noche cae y el frío es intenso como nunca. Consume un recurso de madera o aplica 1PD a uno de tus soldados.</align>"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "+2 ACECHO"
+              }
+            }
+          ]
         },
         {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "<align=\"center\">La pesada noche cae y el frío es intenso como nunca. Consume un recurso de madera o aplica 1PD a uno de tus soldados.</align>"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247362,
+          "last_modification_date_unix": 1724464610,
+          "details":
+          [
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "+1 ACECHO"
+              }
+            },
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "El Hambre del Bosque"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "<align=\"center\">Mientras todos duermen las ratas y alimañas del bosques se cuelan en tu campamento. \nDestruye dos recursos de comida.</align>"
+              }
+            }
+          ]
         },
         {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "+2 ACECHO"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724464610,
-      "details":
-      [
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "+1 ACECHO"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247363,
+          "last_modification_date_unix": 1724465114,
+          "details":
+          [
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "visible": "False"
+              }
+            },
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "Gritos y Gruñidos"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "<align=\"center\">Se escuchan gritos en el bosque, notas algo brillante en el suelo, puedes adentrarte a ver de que se trata. Si quieres puedes tomar un objeto del mazo y añadir una criatura al acecho.</align>"
+              }
+            },
+            {
+              "name": "icon",
+              "data":
+              {
+                "visible": "False"
+              }
+            },
+            {
+              "name": "border",
+              "data":
+              {
+                "visible": "True"
+              }
+            },
+            {
+              "name": "bg_special",
+              "data":
+              {
+                "visible": "False"
+              }
+            }
+          ]
         },
         {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "El Hambre del Bosque"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247364,
+          "last_modification_date_unix": 1724682480,
+          "details":
+          [
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "Paz en el Bosque"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "<align=\"center\">La noche transcurre tranquila, las estrellas iluminan el cielo y una suave brisa trae esperanza.</align>"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "+1 ACECHO"
+              }
+            }
+          ]
         },
         {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "<align=\"center\">Mientras todos duermen las ratas y alimañas del bosques se cuelan en tu campamento. \nDestruye dos recursos de comida.</align>"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724465114,
-      "details":
-      [
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "visible": "False"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247365,
+          "last_modification_date_unix": 1724683898,
+          "details":
+          [
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "La Oscuridad"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "<align=\"center\">Desde la densidad del bosque se siente el crujir de ramas pisoteadas, los observan desde la espesura.</align>"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "+2 ACECHO\n"
+              }
+            }
+          ]
         },
         {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "Gritos y Gruñidos"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247366,
+          "last_modification_date_unix": 1724683951,
+          "details":
+          [
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "<align=\"center\">El silencio es absoluto, tanto lo es que ni los tipicos sonidos del bosque se oyen, inquietos pasan la noche junto al fuego.</align>"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "+1 ACECHO"
+              }
+            },
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "Tranquilidad Perturbadora"
+              }
+            }
+          ]
         },
         {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "<align=\"center\">Se escuchan gritos en el bosque, notas algo brillante en el suelo, puedes adentrarte a ver de que se trata. Si quieres puedes tomar un objeto del mazo y añadir una criatura al acecho.</align>"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247367,
+          "last_modification_date_unix": 1724693737,
+          "details":
+          [
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "Aguacero"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "<align=\"center\">Una fuerte tormenta azota el campamento, el agua se filtra por todo el lugar. Si aún no construiste la TIENDA, uno de tus soldados se enferma (añade el estado \"enfermo\" a uno de tus soldados).<size=79%><b><u></align>"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "visible": "False"
+              }
+            },
+            {
+              "name": "icon",
+              "data":
+              {
+                "visible": "False"
+              }
+            },
+            {
+              "name": "bg_special",
+              "data":
+              {
+                "visible": "False"
+              }
+            }
+          ]
         },
         {
-          "name": "icon",
-          "data":
-          {
-            "visible": "False"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247368,
+          "last_modification_date_unix": 1724935761,
+          "details":
+          [
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "Noche en Vigilia"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "\nTras escuchar extraños sonidos pasan la noche en vigilia, parece que se preparan para atacar.\n\nVoltea dos criaturas del acecho y colocalas en el frente de combate!"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "visible": "False"
+              }
+            },
+            {
+              "name": "icon",
+              "data":
+              {
+                "visible": "False"
+              }
+            },
+            {
+              "name": "bg_special",
+              "data":
+              {
+                "visible": "False"
+              }
+            }
+          ]
         },
         {
-          "name": "border",
-          "data":
-          {
-            "visible": "True"
-          }
+          "amount": 5,
+          "creation_date_unix": 1724247369,
+          "last_modification_date_unix": 1740965984,
+          "details":
+          [
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "Monstruos al Acecho"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "Añade tandos monstruos al acecho como fichas de oscuridad haya en la zona de acecho."
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "+X ACECHO"
+              }
+            }
+          ]
         },
         {
-          "name": "bg_special",
-          "data":
-          {
-            "visible": "False"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724682480,
-      "details":
-      [
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "Paz en el Bosque"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247370,
+          "last_modification_date_unix": 1740967215,
+          "details":
+          [
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "\nAñade una ficha de oscuridad a la zona de acecho.\n\n<size=70%><i>Si la criatura especial ya fue \nrevelada, en lugar de añadir \nfichas de oscuridad retira \n2 puntos de daño de \ndicha criatura.</i></size>"
+              }
+            },
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "OSCURIDAD CRECIENTE"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "+1 OSCURIDAD"
+              }
+            },
+            {
+              "name": "icon",
+              "data":
+              {
+                "value": "Skull/triple-skulls"
+              }
+            }
+          ]
         },
         {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "<align=\"center\">La noche transcurre tranquila, las estrellas iluminan el cielo y una suave brisa trae esperanza.</align>"
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "+1 ACECHO"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724683898,
-      "details":
-      [
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "La Oscuridad"
-          }
-        },
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "<align=\"center\">Desde la densidad del bosque se siente el crujir de ramas pisoteadas, los observan desde la espesura.</align>"
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "+2 ACECHO\n"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724683951,
-      "details":
-      [
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "<align=\"center\">El silencio es absoluto, tanto lo es que ni los tipicos sonidos del bosque se oyen, inquietos pasan la noche junto al fuego.</align>"
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "+1 ACECHO"
-          }
-        },
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "Tranquilidad Perturbadora"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724693737,
-      "details":
-      [
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "Aguacero"
-          }
-        },
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "<align=\"center\">Una fuerte tormenta azota el campamento, el agua se filtra por todo el lugar. Si aún no construiste la TIENDA, uno de tus soldados se enferma (añade el estado \"enfermo\" a uno de tus soldados).<size=79%><b><u></align>"
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "visible": "False"
-          }
-        },
-        {
-          "name": "icon",
-          "data":
-          {
-            "visible": "False"
-          }
-        },
-        {
-          "name": "bg_special",
-          "data":
-          {
-            "visible": "False"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724935761,
-      "details":
-      [
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "Noche en Vigilia"
-          }
-        },
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "\nTras escuchar extraños sonidos pasan la noche en vigilia, parece que se preparan para atacar.\n\nVoltea dos criaturas del acecho y colocalas en el frente de combate!"
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "visible": "False"
-          }
-        },
-        {
-          "name": "icon",
-          "data":
-          {
-            "visible": "False"
-          }
-        },
-        {
-          "name": "bg_special",
-          "data":
-          {
-            "visible": "False"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 5,
-      "last_modification_date_unix": 1740965984,
-      "details":
-      [
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "Monstruos al Acecho"
-          }
-        },
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "Añade tandos monstruos al acecho como fichas de oscuridad haya en la zona de acecho."
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "+X ACECHO"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1740967215,
-      "details":
-      [
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "\nAñade una ficha de oscuridad a la zona de acecho.\n\n<size=70%><i>Si la criatura especial ya fue \nrevelada, en lugar de añadir \nfichas de oscuridad retira \n2 puntos de daño de \ndicha criatura.</i></size>"
-          }
-        },
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "OSCURIDAD CRECIENTE"
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "+1 OSCURIDAD"
-          }
-        },
-        {
-          "name": "icon",
-          "data":
-          {
-            "value": "Skull/triple-skulls"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 1,
-      "last_modification_date_unix": 1740967169,
-      "details":
-      [
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "value": "CRIATURA ESPECIAL",
-            "text_size": "3.2"
-          }
-        },
-        {
-          "name": "icon",
-          "data":
-          {
-            "value": "Creature/brute"
-          }
-        },
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "value": "Voltea la carta de criatura especial.\nRetira esta carta y vuelve a barajar el   mazo de eventos.\n\n<i><size=70%>Debes vencer a la criatura   especial antes que se termine          el nuevo mazo de eventos.</size></i>"
-          }
-        },
-        {
-          "name": "tx_title",
-          "data":
-          {
-            "value": "REVELACION"
-          }
+          "amount": 1,
+          "creation_date_unix": 1724247371,
+          "last_modification_date_unix": 1740967169,
+          "details":
+          [
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "value": "CRIATURA ESPECIAL",
+                "text_size": "3.2"
+              }
+            },
+            {
+              "name": "icon",
+              "data":
+              {
+                "value": "Creature/brute"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "value": "Voltea la carta de criatura especial.\nRetira esta carta y vuelve a barajar el   mazo de eventos.\n\n<i><size=70%>Debes vencer a la criatura   especial antes que se termine          el nuevo mazo de eventos.</size></i>"
+              }
+            },
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "value": "REVELACION"
+              }
+            }
+          ]
         }
       ]
     }

@@ -1,107 +1,120 @@
 {
-  "json_version": 3,
-  "name": "Tokens",
-  "blueprint_name": "BP_Tokens",
-  "hint_order_index": 4,
-  "zoom": 0,
-  "items":
+  "json_version": 5,
+  "sets":
   [
     {
-      "amount": 8,
-      "last_modification_date_unix": 1729781711,
-      "details":
+      "name": "Tokens",
+      "blueprint_name": "BP_Tokens",
+      "hint_order_index": 4,
+      "zoom": 0,
+      "collapsed": false,
+      "items":
       [
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "tokens/food.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 8,
-      "last_modification_date_unix": 1729781760,
-      "details":
-      [
+          "amount": 8,
+          "creation_date_unix": 1724247384,
+          "last_modification_date_unix": 1729781711,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "tokens/food.png"
+              }
+            }
+          ]
+        },
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "tokens/wood.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 8,
-      "last_modification_date_unix": 1729781771,
-      "details":
-      [
+          "amount": 8,
+          "creation_date_unix": 1724247385,
+          "last_modification_date_unix": 1729781760,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "tokens/wood.png"
+              }
+            }
+          ]
+        },
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "tokens/stone.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 15,
-      "last_modification_date_unix": 1729781778,
-      "details":
-      [
+          "amount": 8,
+          "creation_date_unix": 1724247386,
+          "last_modification_date_unix": 1729781771,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "tokens/stone.png"
+              }
+            }
+          ]
+        },
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "tokens/blood.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 5,
-      "last_modification_date_unix": 1729782633,
-      "details":
-      [
+          "amount": 15,
+          "creation_date_unix": 1724247387,
+          "last_modification_date_unix": 1729781778,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "tokens/blood.png"
+              }
+            }
+          ]
+        },
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "tokens/skull2.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 6,
-      "last_modification_date_unix": 1729781832,
-      "details":
-      [
+          "amount": 5,
+          "creation_date_unix": 1724247388,
+          "last_modification_date_unix": 1729782633,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "tokens/skull2.png"
+              }
+            }
+          ]
+        },
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "tokens/wall.png",
-            "img_mask_radius": "0.8"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 5,
-      "last_modification_date_unix": 1729781844,
-      "details":
-      [
+          "amount": 6,
+          "creation_date_unix": 1724247389,
+          "last_modification_date_unix": 1729781832,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "tokens/wall.png",
+                "img_mask_radius": "0.8"
+              }
+            }
+          ]
+        },
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "tokens/weaknes.png"
-          }
+          "amount": 5,
+          "creation_date_unix": 1724247390,
+          "last_modification_date_unix": 1729781844,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "tokens/weaknes.png"
+              }
+            }
+          ]
         }
       ]
     }

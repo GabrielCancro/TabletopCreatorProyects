@@ -1,177 +1,187 @@
 {
-  "json_version": 3,
-  "name": "Enemies",
-  "blueprint_name": "BP_Enemy",
-  "hint_order_index": 3,
-  "zoom": 0,
-  "items":
+  "json_version": 5,
+  "sets":
   [
     {
-      "amount": 5,
-      "last_modification_date_unix": 1724870324,
-      "details":
+      "name": "Enemies",
+      "blueprint_name": "BP_Enemy",
+      "hint_order_index": 3,
+      "zoom": 0,
+      "collapsed": false,
+      "items":
       [
         {
-          "name": "text_top",
-          "data":
-          {
-            "value": "Trasgo"
-          }
+          "amount": 5,
+          "creation_date_unix": 1724247380,
+          "last_modification_date_unix": 1724870324,
+          "details":
+          [
+            {
+              "name": "text_top",
+              "data":
+              {
+                "value": "Trasgo"
+              }
+            },
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "Enemies/trasgo.png",
+                "img_offset": "0, 0.5"
+              }
+            },
+            {
+              "name": "text_bottom",
+              "data":
+              {
+                "value": "1"
+              }
+            },
+            {
+              "name": "text_bottom_001",
+              "data":
+              {
+                "value": "4"
+              }
+            },
+            {
+              "name": "text_bottom_002",
+              "data":
+              {
+                "value": "2"
+              }
+            }
+          ]
         },
         {
-          "name": "logo",
-          "data":
-          {
-            "value": "Enemies/trasgo.png",
-            "img_offset": "0, 0.5"
-          }
+          "amount": 4,
+          "creation_date_unix": 1724247381,
+          "last_modification_date_unix": 1724870400,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "Enemies/lobo.png"
+              }
+            },
+            {
+              "name": "text_top",
+              "data":
+              {
+                "value": "Lobo"
+              }
+            },
+            {
+              "name": "text_bottom_002",
+              "data":
+              {
+                "value": "1"
+              }
+            },
+            {
+              "name": "text_bottom_001",
+              "data":
+              {
+                "value": "5"
+              }
+            },
+            {
+              "name": "text_bottom",
+              "data":
+              {
+                "value": "1"
+              }
+            }
+          ]
         },
         {
-          "name": "text_bottom",
-          "data":
-          {
-            "value": "1"
-          }
+          "amount": 3,
+          "creation_date_unix": 1724247382,
+          "last_modification_date_unix": 1724870436,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "Enemies/spider.png"
+              }
+            },
+            {
+              "name": "text_bottom_001",
+              "data":
+              {
+                "value": "4"
+              }
+            },
+            {
+              "name": "text_top",
+              "data":
+              {
+                "value": "Aracnido"
+              }
+            },
+            {
+              "name": "text_bottom",
+              "data":
+              {
+                "value": "2"
+              }
+            },
+            {
+              "name": "text_bottom_002",
+              "data":
+              {
+                "value": "2"
+              }
+            }
+          ]
         },
         {
-          "name": "text_bottom_001",
-          "data":
-          {
-            "value": "4"
-          }
-        },
-        {
-          "name": "text_bottom_002",
-          "data":
-          {
-            "value": "2"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 4,
-      "last_modification_date_unix": 1724870400,
-      "details":
-      [
-        {
-          "name": "logo",
-          "data":
-          {
-            "value": "Enemies/lobo.png"
-          }
-        },
-        {
-          "name": "text_top",
-          "data":
-          {
-            "value": "Lobo"
-          }
-        },
-        {
-          "name": "text_bottom_002",
-          "data":
-          {
-            "value": "1"
-          }
-        },
-        {
-          "name": "text_bottom_001",
-          "data":
-          {
-            "value": "5"
-          }
-        },
-        {
-          "name": "text_bottom",
-          "data":
-          {
-            "value": "1"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 3,
-      "last_modification_date_unix": 1724870436,
-      "details":
-      [
-        {
-          "name": "logo",
-          "data":
-          {
-            "value": "Enemies/spider.png"
-          }
-        },
-        {
-          "name": "text_bottom_001",
-          "data":
-          {
-            "value": "4"
-          }
-        },
-        {
-          "name": "text_top",
-          "data":
-          {
-            "value": "Aracnido"
-          }
-        },
-        {
-          "name": "text_bottom",
-          "data":
-          {
-            "value": "2"
-          }
-        },
-        {
-          "name": "text_bottom_002",
-          "data":
-          {
-            "value": "2"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724870391,
-      "details":
-      [
-        {
-          "name": "logo",
-          "data":
-          {
-            "value": "Enemies/huargo.png"
-          }
-        },
-        {
-          "name": "text_bottom",
-          "data":
-          {
-            "value": "2"
-          }
-        },
-        {
-          "name": "text_bottom_002",
-          "data":
-          {
-            "value": "3"
-          }
-        },
-        {
-          "name": "text_top",
-          "data":
-          {
-            "value": "Huargo"
-          }
-        },
-        {
-          "name": "text_bottom_001",
-          "data":
-          {
-            "value": "4"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247383,
+          "last_modification_date_unix": 1724870391,
+          "details":
+          [
+            {
+              "name": "logo",
+              "data":
+              {
+                "value": "Enemies/huargo.png"
+              }
+            },
+            {
+              "name": "text_bottom",
+              "data":
+              {
+                "value": "2"
+              }
+            },
+            {
+              "name": "text_bottom_002",
+              "data":
+              {
+                "value": "3"
+              }
+            },
+            {
+              "name": "text_top",
+              "data":
+              {
+                "value": "Huargo"
+              }
+            },
+            {
+              "name": "text_bottom_001",
+              "data":
+              {
+                "value": "4"
+              }
+            }
+          ]
         }
       ]
     }

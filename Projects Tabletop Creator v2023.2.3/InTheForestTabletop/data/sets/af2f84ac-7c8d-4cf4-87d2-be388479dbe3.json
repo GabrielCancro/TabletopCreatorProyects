@@ -1,270 +1,284 @@
 {
-  "json_version": 3,
-  "name": "Items",
-  "blueprint_name": "BP_Item",
-  "hint_order_index": 0,
-  "zoom": 0,
-  "items":
+  "json_version": 5,
+  "sets":
   [
     {
-      "amount": 2,
-      "last_modification_date_unix": 1724870678,
-      "details":
+      "name": "Items",
+      "blueprint_name": "BP_Item",
+      "hint_order_index": 0,
+      "zoom": 0,
+      "collapsed": false,
+      "items":
       [
         {
-          "name": "titulo",
-          "data":
-          {
-            "value": "<align=\"left\">Ración de viaje     ***</align>"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247353,
+          "last_modification_date_unix": 1724870678,
+          "details":
+          [
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "<align=\"left\">Ración de viaje     ***</align>"
+              }
+            },
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "<align=\"left\">Puedes usarlo para evitar gastar recursos de comida de tu reserva al alimentar a tus soldados. </align><align=\"justified\">"
+              }
+            },
+            {
+              "name": "tipo",
+              "data":
+              {
+                "value": "TRES USOS",
+                "text_alignment_h": "center"
+              }
+            },
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/RacionDeViaje.png"
+              }
+            }
+          ]
         },
         {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "<align=\"left\">Puedes usarlo para evitar gastar recursos de comida de tu reserva al alimentar a tus soldados. </align><align=\"justified\">"
-          }
+          "amount": 4,
+          "creation_date_unix": 1724247354,
+          "last_modification_date_unix": 1729774718,
+          "details":
+          [
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "<align=\"left\">Medicina</align>"
+              }
+            },
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "<align=\"left\">Utiliza esta hierba medicinal para recuperar 2PD a un soldado, además quita una ficha de debilidad si tuviese.</align><align=\"justified\">"
+              }
+            },
+            {
+              "name": "tipo",
+              "data":
+              {
+                "value": "UN USO"
+              }
+            },
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/hierba.png"
+              }
+            }
+          ]
         },
         {
-          "name": "tipo",
-          "data":
-          {
-            "value": "TRES USOS",
-            "text_alignment_h": "center"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247355,
+          "last_modification_date_unix": 1724870870,
+          "details":
+          [
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "<align=\"left\">Si sacas dos numeros iguales en tus dados durante un ataque, infliges 1PD extra, incluso si fallas el ataque.</align><align=\"justified\">"
+              }
+            },
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "Espada Elfica"
+              }
+            },
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/espadon.png"
+              }
+            }
+          ]
         },
         {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/RacionDeViaje.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 4,
-      "last_modification_date_unix": 1729774718,
-      "details":
-      [
-        {
-          "name": "titulo",
-          "data":
-          {
-            "value": "<align=\"left\">Medicina</align>"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247356,
+          "last_modification_date_unix": 1724870863,
+          "details":
+          [
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/armadura_coraza.png"
+              }
+            },
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "Armadura"
+              }
+            },
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "<align=\"left\">Al recibir daño a causa de un dado con el numero [1], absorbe dicho daño, cuando haya absorbido 4PD este objeto se destruye y retira del juego.</align><align=\"justified\">"
+              }
+            }
+          ]
         },
         {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "<align=\"left\">Utiliza esta hierba medicinal para recuperar 2PD a un soldado, además quita una ficha de debilidad si tuviese.</align><align=\"justified\">"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247357,
+          "last_modification_date_unix": 1724464189,
+          "details":
+          [
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "<align=\"left\">Permite gastar DOS acciones de ataque para realizar un ataque a distancia, realiza una tirada normal de ataque pero ignora el daño recibido.</align><align=\"justified\">"
+              }
+            },
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "<align=\"left\">Arco Largo</align>"
+              }
+            },
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/arco.png"
+              }
+            }
+          ]
         },
         {
-          "name": "tipo",
-          "data":
-          {
-            "value": "UN USO"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247358,
+          "last_modification_date_unix": 1724870857,
+          "details":
+          [
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "<align=\"left\">Realiza una tirada de dos dados, por cada dado mayor o igual a [3], retira una criatura del area de acecho y barajala de nuevo en su mazo.</align><align=\"justified\">"
+              }
+            },
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "Pirotecnia"
+              }
+            },
+            {
+              "name": "tipo",
+              "data":
+              {
+                "value": "<align=\"center\">UN USO</align>"
+              }
+            },
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/firework.jpg"
+              }
+            }
+          ]
         },
         {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/hierba.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724870870,
-      "details":
-      [
-        {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "<align=\"left\">Si sacas dos numeros iguales en tus dados durante un ataque, infliges 1PD extra, incluso si fallas el ataque.</align><align=\"justified\">"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247359,
+          "last_modification_date_unix": 1724870807,
+          "details":
+          [
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "<align=\"left\">Usa esta mochila durante una expedición para volver a tirar ambos dados si no estas conforme con el resultado.</align><align=\"justified\">"
+              }
+            },
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "Mochila de Acampe  **",
+                "text_size": "4.6",
+                "text_alignment_h": "left"
+              }
+            },
+            {
+              "name": "tipo",
+              "data":
+              {
+                "value": "<align=\"center\">DOS USOS</align>"
+              }
+            },
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/mochila.png"
+              }
+            }
+          ]
         },
         {
-          "name": "titulo",
-          "data":
-          {
-            "value": "Espada Elfica"
-          }
-        },
-        {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/espadon.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724870863,
-      "details":
-      [
-        {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/armadura_coraza.png"
-          }
-        },
-        {
-          "name": "titulo",
-          "data":
-          {
-            "value": "Armadura"
-          }
-        },
-        {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "<align=\"left\">Al recibir daño a causa de un dado con el numero [1], absorbe dicho daño, cuando haya absorbido 4PD este objeto se destruye y retira del juego.</align><align=\"justified\">"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724464189,
-      "details":
-      [
-        {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "<align=\"left\">Permite gastar DOS acciones de ataque para realizar un ataque a distancia, realiza una tirada normal de ataque pero ignora el daño recibido.</align><align=\"justified\">"
-          }
-        },
-        {
-          "name": "titulo",
-          "data":
-          {
-            "value": "<align=\"left\">Arco Largo</align>"
-          }
-        },
-        {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/arco.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724870857,
-      "details":
-      [
-        {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "<align=\"left\">Realiza una tirada de dos dados, por cada dado mayor o igual a [3], retira una criatura del area de acecho y barajala de nuevo en su mazo.</align><align=\"justified\">"
-          }
-        },
-        {
-          "name": "titulo",
-          "data":
-          {
-            "value": "Pirotecnia"
-          }
-        },
-        {
-          "name": "tipo",
-          "data":
-          {
-            "value": "<align=\"center\">UN USO</align>"
-          }
-        },
-        {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/firework.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724870807,
-      "details":
-      [
-        {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "<align=\"left\">Usa esta mochila durante una expedición para volver a tirar ambos dados si no estas conforme con el resultado.</align><align=\"justified\">"
-          }
-        },
-        {
-          "name": "titulo",
-          "data":
-          {
-            "value": "Mochila de Acampe  **",
-            "text_size": "4.6",
-            "text_alignment_h": "left"
-          }
-        },
-        {
-          "name": "tipo",
-          "data":
-          {
-            "value": "<align=\"center\">DOS USOS</align>"
-          }
-        },
-        {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/mochila.png"
-          }
-        }
-      ]
-    },
-    {
-      "amount": 2,
-      "last_modification_date_unix": 1724870954,
-      "details":
-      [
-        {
-          "name": "imagen",
-          "data":
-          {
-            "value": "Items/tools.png"
-          }
-        },
-        {
-          "name": "titulo",
-          "data":
-          {
-            "value": "Herramientas        ***"
-          }
-        },
-        {
-          "name": "tipo",
-          "data":
-          {
-            "value": "TRES USOS"
-          }
-        },
-        {
-          "name": "descripcion",
-          "data":
-          {
-            "value": "Puedes usar estas herramientas para volver a realizar una tirada de recolectar recursos si no estas conforme con el resultado"
-          }
+          "amount": 2,
+          "creation_date_unix": 1724247360,
+          "last_modification_date_unix": 1724870954,
+          "details":
+          [
+            {
+              "name": "imagen",
+              "data":
+              {
+                "value": "Items/tools.png"
+              }
+            },
+            {
+              "name": "titulo",
+              "data":
+              {
+                "value": "Herramientas        ***"
+              }
+            },
+            {
+              "name": "tipo",
+              "data":
+              {
+                "value": "TRES USOS"
+              }
+            },
+            {
+              "name": "descripcion",
+              "data":
+              {
+                "value": "Puedes usar estas herramientas para volver a realizar una tirada de recolectar recursos si no estas conforme con el resultado"
+              }
+            }
+          ]
         }
       ]
     }

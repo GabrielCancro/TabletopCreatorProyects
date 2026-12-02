@@ -1,4 +1,7 @@
 {
-  "json_version": 3,
-  "recent_icons": "[\"Skull/triple-skulls\",\"Heart/hearts\",\"Heart/centaur-heart\",\"Shield/slashed-shield\",\"Blade/shard-sword\",\"Dice/rolling-dices\",\"Ball/moon\",\"Sky/sun\",\"Creature/imp-laugh\",\"Creature/brute\"]"
+  "json_version": 5,
+  "project_settings":
+  {
+    "recent_icons": "[\"Skull/triple-skulls\",\"Heart/hearts\",\"Heart/centaur-heart\",\"Shield/slashed-shield\",\"Blade/shard-sword\",\"Dice/rolling-dices\",\"Ball/moon\",\"Sky/sun\",\"Creature/imp-laugh\",\"Creature/brute\"]"
+  }
 }

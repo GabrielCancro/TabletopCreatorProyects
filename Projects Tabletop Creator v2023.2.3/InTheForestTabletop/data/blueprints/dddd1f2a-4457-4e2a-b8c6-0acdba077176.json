@@ -1,157 +1,123 @@
 {
-  "json_version": 3,
-  "name": "BP_Event",
-  "type": "card",
-  "layout_size_mm": "40, 60",
-  "main_panel_name": "tx_title",
-  "hint_order_index": 1,
-  "front_layers":
+  "json_version": 5,
+  "blueprints":
   [
     {
-      "name": "default",
-      "panels":
+      "name": "BP_Event",
+      "type": "card",
+      "layout_size_mm": "40, 60",
+      "bleeding_size_mm": "0",
+      "main_panel_name": "tx_title",
+      "hint_order_index": 1,
+      "front_groups":
       [
         {
-          "name": "tx_title",
-          "data":
-          {
-            "layout_position": "20.29927, 52.44187",
-            "layout_size": "35.23742, 11.34505",
-            "panel_type": "text",
-            "value": "Nombre Del Evento",
-            "text_font": "Calibri",
-            "layout_constraint_v": "top",
-            "layout_constraint_h": "scale",
-            "color": "#454545FF",
-            "text_line_spacing": "-39"
-          }
-        },
-        {
-          "name": "tx_description",
-          "data":
-          {
-            "layout_position": "20.06754, 27.62036",
-            "layout_size": "35.46026, 36.86417",
-            "panel_type": "text",
-            "value": "<align=\"center\">Descripcion del evento y secuencia de desarrollo, como tambien que sucede y tiradas si se requieren</align>",
-            "text_size": "3.5",
-            "layout_constraint_v": "bottom",
-            "layout_constraint_h": "scale",
-            "text_font": "Calibri",
-            "color": "#444444FF",
-            "text_line_spacing": "-20"
-          }
-        },
-        {
-          "name": "tx_special",
-          "data":
-          {
-            "layout_position": "16.97527, 4.808643",
-            "layout_size": "29.74557, 6.037059",
-            "panel_type": "text",
-            "value": "ESPECIAL",
-            "text_font": "Calibri",
-            "text_size": "4",
-            "layout_constraint_v": "top",
-            "layout_constraint_h": "scale",
-            "color": "#454545FF"
-          }
-        },
-        {
-          "name": "icon",
-          "data":
-          {
-            "layout_position": "33.83284, 4.900022",
-            "layout_size": "8.723873, 6.308429",
-            "panel_type": "icon",
-            "value": "Creature/imp-laugh",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "color": "#353333FF"
-          }
-        },
-        {
-          "name": "bg_special",
-          "data":
-          {
-            "layout_position": "20.07302, 5.270889",
-            "layout_size": "37.38898, 7.956509",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "procedural_radius": "4",
-            "color": "#EDEDEDFF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale"
-          }
-        },
-        {
-          "name": "color_001",
-          "data":
-          {
-            "layout_position": "20.07302, 52.37922",
-            "layout_size": "37.38898, 13.14759",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "procedural_radius": "4",
-            "color": "#EDEDEDFF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "panel_editable": "False"
-          }
-        },
-        {
-          "name": "color",
-          "data":
-          {
-            "layout_position": "20.07302, 30.05641",
-            "layout_size": "37.38898, 57.52756",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "procedural_radius": "4",
-            "color": "#FFFFFFFF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "panel_editable": "False"
-          }
-        },
-        {
-          "name": "border",
-          "data":
-          {
-            "layout_position": "20.00274, 30.07006",
-            "layout_size": "40.00549, 60",
-            "panel_type": "procedural",
-            "value": "Placeholder",
-            "procedural_radius": "5",
-            "color": "#75CAE6FF",
-            "layout_constraint_h": "scale",
-            "layout_constraint_v": "scale",
-            "panel_editable": "False"
-          }
-        }
-      ]
-    }
-  ],
-  "back_layers":
-  [
-    {
-      "name": "fixed_back",
-      "panels":
-      [
-        {
-          "name": "back_color",
-          "data":
-          {
-            "layout_position": "20, 30",
-            "layout_size": "40, 60",
-            "panel_type": "image",
-            "value": "bg_forest.png",
-            "color": "#FFFFFFFF",
-            "panel_editable": "False",
-            "layout_constraint_v": "scale",
-            "layout_constraint_h": "scale",
-            "img_fit_mode": "fill"
-          }
+          "name": "default",
+          "panels":
+          [
+            {
+              "name": "tx_title",
+              "data":
+              {
+                "layout_position": "2.680561, 1.885605",
+                "layout_size": "35.23742, 11.34505",
+                "panel_type": "text",
+                "value": "Nombre Del Evento",
+                "text_font": "Calibri",
+                "color": "#454545FF",
+                "text_line_spacing": "-39"
+              }
+            },
+            {
+              "name": "tx_description",
+              "data":
+              {
+                "layout_position": "2.33741, 13.94756",
+                "layout_size": "35.46026, 36.86417",
+                "panel_type": "text",
+                "value": "<align=\"center\">Descripcion del evento y secuencia de desarrollo, como tambien que sucede y tiradas si se requieren</align>",
+                "text_size": "3.5",
+                "text_font": "Calibri",
+                "color": "#444444FF",
+                "text_line_spacing": "-20"
+              }
+            },
+            {
+              "name": "tx_special",
+              "data":
+              {
+                "layout_position": "2.102484, 52.17283",
+                "layout_size": "29.74557, 6.037059",
+                "panel_type": "text",
+                "value": "ESPECIAL",
+                "text_font": "Calibri",
+                "text_size": "4",
+                "color": "#454545FF"
+              }
+            },
+            {
+              "name": "icon",
+              "data":
+              {
+                "layout_position": "29.47091, 51.94576",
+                "layout_size": "8.723873, 6.308429",
+                "panel_type": "icon",
+                "value": "Creature/imp-laugh",
+                "color": "#353333FF"
+              }
+            },
+            {
+              "name": "bg_special",
+              "data":
+              {
+                "layout_position": "1.378529, 50.75085",
+                "layout_size": "37.38898, 7.956509",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "procedural_radius": "4",
+                "color": "#EDEDEDFF"
+              }
+            },
+            {
+              "name": "color_001",
+              "data":
+              {
+                "layout_position": "1.378529, 1.046986",
+                "layout_size": "37.38898, 13.14759",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "procedural_radius": "4",
+                "color": "#EDEDEDFF",
+                "panel_editable": "False"
+              }
+            },
+            {
+              "name": "color",
+              "data":
+              {
+                "layout_position": "1.378529, 1.17981",
+                "layout_size": "37.38898, 57.52756",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "procedural_radius": "4",
+                "color": "#FFFFFFFF",
+                "panel_editable": "False"
+              }
+            },
+            {
+              "name": "border",
+              "data":
+              {
+                "layout_position": "-0.000003815, -0.07006073",
+                "layout_size": "40.00549, 60",
+                "panel_type": "procedural",
+                "value": "Placeholder",
+                "procedural_radius": "5",
+                "color": "#75CAE6FF",
+                "panel_editable": "False"
+              }
+            }
+          ]
         }
       ]
     }
